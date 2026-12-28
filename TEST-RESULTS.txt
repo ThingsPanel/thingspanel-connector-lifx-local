@@ -1,0 +1,13 @@
+=== RUN   TestLocalQuery
+--- PASS: TestLocalQuery (0.00s)
+=== RUN   TestBadState
+--- PASS: TestBadState (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-lifx-local	(cached)
+9e8317e7c2eda770185041ffcc9d6c5ff77f00644998c59ab7305040cad3f703  /tmp/southenv-bin/lifx-amd64
+2486335042c4783b01355f14e1c9da7e4bdabe59e975e6f74a960b126e8d5380  /tmp/southenv-bin/lifx-arm64
+SDK actual binary smoke
+{"instanceID":"demo","serviceIdentifier":"lifx-local","status":"ok"}
+
+{"schema":{"properties":{"host":{"title":"已授权设备 IPv4","type":"string"},"serial":{"title":"设备六字节序列号（12位十六进制）","type":"string"}},"required":["host","serial"],"title":"LIFX 局域网只读连接","type":"object","x-order":["host","serial"]}}
+

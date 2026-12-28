@@ -1,0 +1,1 @@
+The pinned SDK v1.1.0 lacks an included license. Before public distribution, retain the project owner's authorization and exact SDK source scope; refer to https://github.com/ThingsPanel/device-connector-sdk-go/blob/b9d144ebf337200717dd606f10512f69ebc5607b/LICENSE_SCOPE.md . This independent connector license does not grant or expand SDK rights.

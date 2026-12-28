@@ -1,0 +1,3 @@
+ThingsPanel LIFX connector.
+Original first-party adaptation of ThingsPanel Connector Kit service-go, SDK v1.1.0.
+SDK has separate license scope; not relicensed here. Preserve SDK distribution authorization and dependency notices before release.
