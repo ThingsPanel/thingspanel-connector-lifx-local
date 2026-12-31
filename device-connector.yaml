@@ -4,9 +4,9 @@ metadata:
   name: lifx-local
   displayName: "LIFX 局域网灯光状态"
   connectorKey: lifx-local
-  version: "1.0.0"
+  version: "1.0.1"
 spec:
-  image: ghcr.io/thingspanel/thingspanel-connector-lifx-local:v1.0.0
+  image: ghcr.io/thingspanel/thingspanel-connector-lifx-local:v1.0.1
   httpPort: 9001
   healthCheckPath: /health
   mqttTopicPrefix: "plugin/lifx-local/"
